@@ -19,3 +19,7 @@
 
 `npm update -g`
  - Updates npm
+
+## Extra Ref
+ - [FAQ Homebrew](https://docs.brew.sh/FAQ)
+ - [Helpful Medium Article](https://medium.com/@waxzce/keeping-macos-clean-this-is-my-osx-brew-update-cli-command-6c8f12dc1731)
